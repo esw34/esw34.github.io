@@ -211,7 +211,9 @@
     color: var(--muted);
   }
   .teaching-item li { margin-top: 0.15rem; }
-
+  .teaching-item .terms { font-style: italic; }
+  .teaching-item .terms::before { content: "·"; font-style: normal; margin: 0 0.45rem; }
+  
   footer {
     margin-top: 4.5rem;
     padding-top: 1.2rem;
@@ -335,21 +337,23 @@
     <div class="teaching-item">
       <p><strong>Teaching Assistant</strong></p>
       <ul>
-        <li>ECON 509 &nbsp;&middot;&nbsp; Macroeconomic Analysis III (first-year Ph.D. core)</li>
-        <li>ECON 491 &nbsp;&middot;&nbsp; Issues in Economic Development</li>
-        <li>ECON 411 &nbsp;&middot;&nbsp; Behavioral Economics</li>
+        <li>ECON 509 &nbsp;&middot;&nbsp; Macroeconomic Analysis III (first-year Ph.D. core)<span class="terms">Spring 2026, Spring 2025</span></li>
+        <li>ECON 491 &nbsp;&middot;&nbsp; Issues in Economic Development <span class="terms">Winter 2024</span> </li>
+        <li>ECON 411 &nbsp;&middot;&nbsp; Behavioral Economics<span class="terms">Winter 2024</span></li>
+        <li>ECON 201 &nbsp;&middot;&nbsp; Introduction to Macroeconomics<span class="terms">Autumn 2026, Spring 2024</span></li>
+        <li>ECON 200 &nbsp;&middot;&nbsp; Introduction to Microeconomics<span class="terms">Autumn 2025, Autumn 2023, Spring 2023</span></li>
       </ul>
     </div>
 
     <div class="teaching-item">
       <p><strong>Independent Instructor</strong></p>
       <ul>
-        <li>ECON 301 &nbsp;&middot;&nbsp; Intermediate Macroeconomics</li>
-        <li>ECON 201 &nbsp;&middot;&nbsp; Introduction to Macroeconomics</li>
-        <li>ECON 200 &nbsp;&middot;&nbsp; Introduction to Microeconomics</li>
+        <li>ECON 301 &nbsp;&middot;&nbsp; Intermediate Macroeconomics<span class="terms">Winter 2027, Winter 2026 </span></li>
+        <li>ECON 201 &nbsp;&middot;&nbsp; Introduction to Macroeconomics<span class="terms">Summer 2026, Winter 2023</span></li>
+        <li>ECON 200 &nbsp;&middot;&nbsp; Introduction to Microeconomics<span class="terms">Winter 2025, Summer 2023</span></li>
       </ul>
     </div>
-
+    
   </main>
 
   <footer>
